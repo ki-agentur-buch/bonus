@@ -1,0 +1,65 @@
+QUELLEN-STARTLISTE FÜRS MARKT-BRIEFING (zu Kapitel 6)
+=====================================================
+
+Dein Recherche-Analyst ist nur so gut wie die Quellen, die er beobachtet.
+Trag hier 5–10 Quellen ein, die für deinen Markt zählen – idealerweise mit
+RSS-Feed, damit die Brücke sie automatisch mitliest. Die Notiz-Spalte hilft
+dem Denker einzuordnen, warum eine Quelle wichtig ist.
+
+Zu fast jeder seriösen Quelle findest du den RSS-Feed, indem du hinter die
+Adresse /feed oder /rss setzt oder „<Name> RSS" suchst; wo es keinen gibt,
+hilft ein Überwachungsdienst (siehe Kapitel 6).
+
+
+--- LEERE VORLAGE ZUM AUSFÜLLEN ---
+
+QUELLEN-STARTLISTE — [Dein Markt / Thema]
+
+#   Quelle (Name)            URL / RSS-Feed                Notiz (warum wichtig?)
+1   ...                      ...                           ...
+2   ...                      ...                           ...
+3   ...                      ...                           ...
+4   ...                      ...                           ...
+5   ...                      ...                           ...
+6   ...                      ...                           ...
+7   ...                      ...                           ...
+8   ...                      ...                           ...
+9   ...                      ...                           ...
+10  ...                      ...                           ...
+
+Mischung empfohlen: 2–3 Branchen-Medien, 1–2 Wettbewerber-Blogs,
+1–2 offizielle Quellen (Verbände/Behörden), 1–2 breite Tech-/Wirtschaftsnews.
+
+
+--- AUSGEFÜLLTES BEISPIEL (Nadia, Marketing-Beraterin) ---
+
+QUELLEN-STARTLISTE — Online-Marketing für Selbstständige (DACH)
+
+#   Quelle (Name)                 Art                     Notiz (warum wichtig?)
+1   t3n                           Branchen-Medium         Deutschsprachige Digital-/
+                                                          Marketing-News, hohe Taktung
+2   OMR (Online Marketing Rockstars)  Branchen-Medium     Trends, Tool-Tipps, Szene DACH
+3   Google Search Central Blog    Offizielle Quelle       Änderungen an der Google-Suche
+                                                          aus erster Hand (SEO)
+4   Meta for Business – Newsroom  Offizielle Quelle       Regel-/Werbeänderungen bei
+                                                          Instagram & Facebook
+5   Wettbewerber-Blog A           Wettbewerber            Was die direkte Konkurrenz
+                                                          thematisiert und anbietet
+6   Wettbewerber-Blog B           Wettbewerber            Zweite Vergleichsstimme im Markt
+7   Think with Google             Breite Quelle           Daten & Studien zu Nutzer-
+                                                          verhalten, gut für Kundenargumente
+8   Heise online                  Breite Tech-News        Frühe Signale zu KI-/Plattform-
+                                                          Entwicklungen
+9   Bundesverband Digitale
+    Wirtschaft (BVDW)             Verband / offiziell     Rechtliche & Branchen-Leitlinien
+                                                          im DACH-Raum
+10  LinkedIn-News (eigene Branche) Soziale Quelle         Kein RSS → über Überwachungs-
+                                                          dienst oder manuell (Kapitel 6)
+
+Wichtig: Das sind Beispiele zur Veranschaulichung des Musters, keine
+Empfehlung – ersetze sie durch die Quellen, die in DEINER Branche wirklich
+zählen, und starte lieber mit fünf guten als mit zehn mittelmäßigen.
+
+
+-------------------------------------------------------------
+Ausführliche Erklärung: siehe Kapitel 6 im Buch.

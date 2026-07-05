@@ -1,0 +1,40 @@
+BELEG-TABELLEN-STRUKTUR (zu Kapitel 7)
+======================================
+
+Dein Buchhaltungs-Vorbereiter liest Belege aus und legt jede Zeile so in
+deinem Gedächtnis (z. B. Airtable oder Notion) ab. Lege die Tabelle einmal
+mit genau diesen Spalten an – dann passt der Output des Denkers exakt in die
+Felder.
+
+Diese Struktur bereitet nur vor; die revisionssichere Buchung passiert
+weiterhin im zertifizierten Buchhaltungstool (siehe Tool-Übersicht).
+
+
+--- SPALTEN ---
+
+BELEG-TABELLE — Spalten
+
+Lieferant        (Text)      z. B. „Bürobedarf Müller GmbH"
+Datum            (Datum)     Belegdatum, Format JJJJ-MM-TT
+Brutto           (Zahl)      Gesamtbetrag inkl. Steuer
+Netto            (Zahl)      Betrag ohne Steuer
+Steuersatz       (Zahl/%)    z. B. 19, 7 oder 0
+Steuerbetrag     (Zahl)      ausgewiesener Steueranteil
+Kategorie        (Auswahl)   z. B. Bürobedarf, Software, Reise, Bewirtung
+Währung          (Text)      z. B. EUR, USD
+Konfidenz        (Auswahl)   hoch / mittel / niedrig – wie sicher die KI
+                             beim Auslesen war („niedrig" = du prüfst nach)
+Belegbild-Link   (Link)      Verweis aufs Original (z. B. Google-Drive-Datei)
+
+
+--- TIPP ---
+
+Lass den Denker die Werte als JSON ausgeben (mit den Feld-Namen aus dem
+Kapitel-7-Prompt: lieferant, datum, brutto_betrag, netto_betrag, steuersatz,
+steuerbetrag, kategorie, waehrung, konfidenz) und mappe diese Felder in der
+Brücke auf die obigen Spalten – der Denker liefert genau das Schema, das der
+Kapitel-7-Workflow erzeugt.
+
+
+-------------------------------------------------------------
+Ausführliche Erklärung: siehe Kapitel 7 im Buch.

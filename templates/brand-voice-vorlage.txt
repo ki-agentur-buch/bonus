@@ -1,0 +1,80 @@
+BRAND-VOICE-DATEI (zu Kapitel 4)
+================================
+
+Das ist das Dokument, das du deinem Content-Manager mitgibst, damit seine
+Texte nach dir klingen und nicht nach einer KI. Fülle jedes Feld in ganzen,
+ehrlichen Sätzen aus – je konkreter, desto besser trifft der Denker deinen
+Ton. Im Make-Szenario wandert der Inhalt dieser Datei später in den
+Platzhalter {{brand_voice}}.
+
+Der wichtigste Teil sind die Stilbeispiele am Ende: An zwei, drei echten
+Absätzen von dir lernt der Denker deinen Ton besser als aus jeder Regel-Liste.
+
+
+--- LEERE VORLAGE ZUM AUSFÜLLEN ---
+
+BRAND-VOICE-DATEI — [Dein Name / Deine Marke]
+
+TONFALL
+(Wie klingst du? z. B. nüchtern-freundlich, direkt, humorvoll, sachlich-warm.
+Nenne 3–4 Eigenschaften und je ein Gegenteil, das du NICHT willst.)
+→
+
+ANREDE
+(Duzt oder siezt du deine Leser? Wie sprichst du sie an – als „du",
+„ihr", „Sie", beim Vornamen? Gibt es eine feste Begrüßung/Verabschiedung?)
+→
+
+SATZBAU
+(Kurze, knackige Sätze oder ausschweifend? Fragen an den Leser?
+Absätze eher kurz? Aufzählungen erlaubt? Emojis ja/nein/sparsam?)
+→
+
+LIEBLINGSWÖRTER & WENDUNGEN
+(Wörter, Bilder, Redewendungen, die typisch für dich sind und
+immer wieder auftauchen dürfen.)
+→
+
+NO-GOS
+(Wörter, Floskeln, Ton, den du NIE willst – z. B. „revolutionär",
+„game-changer", Marketing-Sprech, Ausrufezeichen-Gewitter,
+gegenderte Formen o. Ä.)
+→
+
+STILBEISPIELE (2–3 echte Textausschnitte von dir)
+Beispiel 1:
+→
+Beispiel 2:
+→
+Beispiel 3:
+→
+
+
+--- AUSGEFÜLLTES BEISPIEL (Julia, Ernährungsberaterin) ---
+
+MEINE SCHREIBSTIMME (Julia, Ernährungsberaterin)
+
+Tonfall: locker, warmherzig, direkt. Ich duze meine Leser immer.
+Ich klinge wie eine gute Freundin, die sich auskennt – nicht wie
+eine Professorin.
+
+Satzbau: kurze Sätze. Lieber zwei knappe als einen verschachtelten.
+Ich stelle gern rhetorische Fragen.
+
+Lieblingswörter/-wendungen: "Fang klein an", "eine einzige Sache",
+"das reicht schon", "ehrlich".
+
+No-Gos (nie verwenden): "ganzheitlich", "implementieren", "synergetisch",
+"in der heutigen schnelllebigen Zeit", "revolutionär", Ausrufezeichen-Ketten.
+
+Was ich vermeide: erhobener Zeigefinger, Diät-Verbotslogik, Fachlatein
+ohne Erklärung.
+
+Typischer Absatz von mir (Stilprobe):
+"Vergiss die perfekte Ernährung. Die gibt es nicht. Was es gibt, ist die
+nächste Mahlzeit – und die kannst du ein kleines bisschen besser machen
+als die letzte. Mehr braucht es am Anfang nicht."
+
+
+-------------------------------------------------------------
+Ausführliche Erklärung: siehe Kapitel 4 im Buch.

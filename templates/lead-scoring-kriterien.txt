@@ -1,0 +1,39 @@
+LEAD-SCORING-KRITERIEN (zu Kapitel 5)
+=====================================
+
+Damit dein Vertriebs-Assistent den Posteingang sinnvoll sortieren kann, muss
+er wissen, was für DICH eine gute Anfrage ist. Diese Vorlage legt fest, was
+hohe, mittlere und niedrige Priorität bedeutet. Du gibst sie dem Denker als
+Maßstab mit; er stuft jede eingehende Anfrage danach ein.
+
+Denk an die Datenschutz-Leitplanke: Namen erst nach der KI-Einstufung wieder
+einsetzen.
+
+
+--- LEERE VORLAGE ZUM AUSFÜLLEN ---
+
+LEAD-SCORING-KRITERIEN — [Dein Angebot]
+
+HOHE PRIORITÄT (sofort ansehen, schnell antworten)
+- Passt zu meinem Kernangebot: ...
+- Budget-/Auftragsgröße mindestens: ...
+- Zeithorizont: konkret / kurzfristig, z. B. ...
+- Weitere klare Kaufsignale: ...
+
+MITTLERE PRIORITÄT (interessant, aber nicht dringend)
+- Grundsätzlich passend, aber: ...
+- Budget unklar oder kleiner: ...
+- Zeithorizont „irgendwann" / unverbindlich: ...
+
+NIEDRIGE PRIORITÄT (später, Standardantwort oder Absage)
+- Passt nicht zum Angebot: ...
+- Reine Werbung / Kaltakquise an mich: ...
+- Typische Anfragen, die ich nicht bediene: ...
+
+AUSGABE
+Der Denker soll je Anfrage ausgeben:
+Priorität (hoch/mittel/niedrig), 1 Satz Begründung, empfohlene nächste Aktion.
+
+
+-------------------------------------------------------------
+Ausführliche Erklärung: siehe Kapitel 5 im Buch.

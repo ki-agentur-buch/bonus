@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Online-Bonus — Die 1-Personen-KI-Agentur</title>
+<style>
+  :root {
+    --bg: #ffffff;
+    --bg-soft: #f5f6f8;
+    --card: #ffffff;
+    --border: #e2e5ea;
+    --text: #1c2230;
+    --text-soft: #565f73;
+    --accent: #2c5d7c;
+    --accent-soft: #eaf1f6;
+    --shadow: 0 1px 3px rgba(20,30,50,.06), 0 6px 20px rgba(20,30,50,.05);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #14171d;
+      --bg-soft: #1a1e26;
+      --card: #1c212b;
+      --border: #2b313d;
+      --text: #e7eaf0;
+      --text-soft: #a2abbd;
+      --accent: #6fb0d6;
+      --accent-soft: #1f2d38;
+      --shadow: 0 1px 3px rgba(0,0,0,.3), 0 6px 20px rgba(0,0,0,.25);
+    }
+  }
+  :root[data-theme="light"] {
+    --bg: #ffffff; --bg-soft: #f5f6f8; --card: #ffffff; --border: #e2e5ea;
+    --text: #1c2230; --text-soft: #565f73; --accent: #2c5d7c;
+    --accent-soft: #eaf1f6; --shadow: 0 1px 3px rgba(20,30,50,.06), 0 6px 20px rgba(20,30,50,.05);
+  }
+  :root[data-theme="dark"] {
+    --bg: #14171d; --bg-soft: #1a1e26; --card: #1c212b; --border: #2b313d;
+    --text: #e7eaf0; --text-soft: #a2abbd; --accent: #6fb0d6;
+    --accent-soft: #1f2d38; --shadow: 0 1px 3px rgba(0,0,0,.3), 0 6px 20px rgba(0,0,0,.25);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap { max-width: 940px; margin: 0 auto; padding: 0 20px; }
+  header {
+    background: var(--bg-soft);
+    border-bottom: 1px solid var(--border);
+    padding: 64px 0 52px;
+  }
+  header .wrap { text-align: center; }
+  .eyebrow {
+    text-transform: uppercase;
+    letter-spacing: .12em;
+    font-size: .78rem;
+    font-weight: 600;
+    color: var(--accent);
+    margin: 0 0 14px;
+  }
+  h1 {
+    font-size: clamp(1.9rem, 5vw, 2.7rem);
+    line-height: 1.15;
+    margin: 0 0 16px;
+    letter-spacing: -.01em;
+  }
+  .subtitle {
+    font-size: 1.12rem;
+    color: var(--text-soft);
+    max-width: 620px;
+    margin: 0 auto 26px;
+  }
+  .badge {
+    display: inline-block;
+    background: var(--accent-soft);
+    color: var(--accent);
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    padding: 7px 16px;
+    font-size: .9rem;
+    font-weight: 600;
+  }
+  main { padding: 48px 0 24px; }
+  section { margin-bottom: 44px; }
+  h2 {
+    font-size: 1.35rem;
+    margin: 0 0 6px;
+    letter-spacing: -.01em;
+  }
+  .section-lead {
+    color: var(--text-soft);
+    margin: 0 0 22px;
+    font-size: .98rem;
+  }
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 16px;
+  }
+  a.card {
+    display: block;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 20px 20px 18px;
+    text-decoration: none;
+    color: inherit;
+    box-shadow: var(--shadow);
+    transition: transform .15s ease, border-color .15s ease;
+  }
+  a.card:hover {
+    transform: translateY(-2px);
+    border-color: var(--accent);
+  }
+  .card .num {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 30px; height: 30px;
+    border-radius: 8px;
+    background: var(--accent-soft);
+    color: var(--accent);
+    font-weight: 700;
+    font-size: .95rem;
+    margin-bottom: 12px;
+  }
+  .card h3 {
+    margin: 0 0 5px;
+    font-size: 1.05rem;
+  }
+  .card p {
+    margin: 0;
+    color: var(--text-soft);
+    font-size: .92rem;
+  }
+  .card .kap {
+    display: block;
+    margin-top: 10px;
+    font-size: .8rem;
+    color: var(--accent);
+    font-weight: 600;
+  }
+  .note {
+    background: var(--bg-soft);
+    border: 1px solid var(--border);
+    border-left: 4px solid var(--accent);
+    border-radius: 10px;
+    padding: 18px 22px;
+  }
+  .note h2 { font-size: 1.15rem; }
+  .note ul { margin: 12px 0 0; padding-left: 20px; }
+  .note li { margin-bottom: 8px; color: var(--text-soft); }
+  footer {
+    border-top: 1px solid var(--border);
+    padding: 32px 0 48px;
+    color: var(--text-soft);
+    font-size: .9rem;
+    text-align: center;
+  }
+  code {
+    background: var(--accent-soft);
+    padding: 1px 6px;
+    border-radius: 5px;
+    font-size: .85em;
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <p class="eyebrow">Online-Bonus zum Buch</p>
+    <h1>Die 1-Personen-KI-Agentur</h1>
+    <p class="subtitle">Alle Prompts, Vorlagen und Baupläne zum Kopieren – damit du deine fünf unsichtbaren Mitarbeiter nicht abtippen musst.</p>
+    <span class="badge">Frei &amp; kostenlos · keine Anmeldung, keine E-Mail nötig</span>
+  </div>
+</header>
+
+<main>
+  <div class="wrap">
+
+    <section>
+      <h2>Worum es hier geht</h2>
+      <p class="section-lead">Das Buch zeigt dir, wie du als Solo-Selbstständige:r fünf KI-„Mitarbeiter" baust. Hier liegen die dazugehörigen Prompts, Vorlagen und Modul-Listen in kopierfertiger Form. Öffne die Datei zu dem Mitarbeiter, den du gerade baust, und leg los. Die Platzhalter wie <code>{{transkript}}</code> bleibst du dabei einfach stehen.</p>
+    </section>
+
+    <section>
+      <h2>Die Prompts</h2>
+      <p class="section-lead">Das Herzstück – wortgetreu aus den Kapiteln, zum direkten Einsetzen in dein KI-Werkzeug.</p>
+      <div class="grid">
+        <a class="card" href="prompts/01-content-manager.md">
+          <span class="num">1</span>
+          <h3>Content-Manager</h3>
+          <p>Blogartikel, LinkedIn-Posts und Newsletter aus einer Sprachnotiz.</p>
+          <span class="kap">Kapitel 4</span>
+        </a>
+        <a class="card" href="prompts/02-vertriebs-assistent.md">
+          <span class="num">2</span>
+          <h3>Vertriebs-Assistent</h3>
+          <p>Mails kategorisieren, als Lead bewerten und Antworten entwerfen.</p>
+          <span class="kap">Kapitel 5</span>
+        </a>
+        <a class="card" href="prompts/03-recherche-analyst.md">
+          <span class="num">3</span>
+          <h3>Recherche-Analyst</h3>
+          <p>Verdichtungs-Prompt fürs Wochen-Briefing plus Deep-Research.</p>
+          <span class="kap">Kapitel 6</span>
+        </a>
+        <a class="card" href="prompts/04-buchhaltung.md">
+          <span class="num">4</span>
+          <h3>Buchhaltung</h3>
+          <p>Belege per Vision-KI auslesen – als sauberes JSON.</p>
+          <span class="kap">Kapitel 7</span>
+        </a>
+        <a class="card" href="prompts/05-office-manager.md">
+          <span class="num">5</span>
+          <h3>Office-Manager</h3>
+          <p>Notizen zerlegen und Meetings nachbereiten.</p>
+          <span class="kap">Kapitel 8</span>
+        </a>
+        <a class="card" href="prompts/06-wissens-chatbot.md">
+          <span class="num">+</span>
+          <h3>Wissens-Chatbot</h3>
+          <p>Die RAG-Anweisung „Antworte nur aus den Dokumenten".</p>
+          <span class="kap">Kapitel 8</span>
+        </a>
+      </div>
+    </section>
+
+    <section>
+      <h2>Vorlagen zum Ausfüllen</h2>
+      <p class="section-lead">Leere Gerüste plus echte Beispiele – kopieren, ausfüllen, einsetzen.</p>
+      <div class="grid">
+        <a class="card" href="templates/brand-voice-vorlage.txt">
+          <h3>Brand-Voice-Vorlage</h3>
+          <p>Damit die KI nach dir klingt – inkl. Julia-Beispiel.</p>
+          <span class="kap">Kapitel 4</span>
+        </a>
+        <a class="card" href="templates/lead-scoring-kriterien.txt">
+          <h3>Lead-Scoring-Kriterien</h3>
+          <p>Was für dich eine gute Anfrage ist.</p>
+          <span class="kap">Kapitel 5</span>
+        </a>
+        <a class="card" href="templates/beleg-tabelle.txt">
+          <h3>Beleg-Tabelle</h3>
+          <p>Die Spaltenstruktur für deine Belegablage.</p>
+          <span class="kap">Kapitel 7</span>
+        </a>
+        <a class="card" href="templates/quellen-startliste.txt">
+          <h3>Quellen-Startliste</h3>
+          <p>Für dein Markt-Briefing – inkl. Nadia-Beispiel.</p>
+          <span class="kap">Kapitel 6</span>
+        </a>
+      </div>
+    </section>
+
+    <section>
+      <h2>Baupläne &amp; Werkzeuge</h2>
+      <p class="section-lead">Der Überblick, der dir hilft, das richtige Setup zu wählen und die Szenarien zu bauen.</p>
+      <div class="grid">
+        <a class="card" href="blueprints/branchen-blueprints.md">
+          <h3>Branchen-Blueprints</h3>
+          <p>Vier Komplett-Setups für typische Solo-Berufe, mit Vergleichstabelle.</p>
+          <span class="kap">Kapitel 11</span>
+        </a>
+        <a class="card" href="tools/tool-uebersicht.md">
+          <h3>Tool-Übersicht</h3>
+          <p>Die Entscheidungs-Matrix und die drei Datenschutz-Leitplanken.</p>
+          <span class="kap">Anhang</span>
+        </a>
+        <a class="card" href="make-szenarien/README.md">
+          <h3>Make-Szenarien</h3>
+          <p>Jeder Mitarbeiter Modul für Modul zum Nachbauen.</p>
+          <span class="kap">Kapitel 4–8</span>
+        </a>
+      </div>
+    </section>
+
+    <section>
+      <div class="note">
+        <h2>Was hier (noch) nicht liegt</h2>
+        <p class="section-lead" style="margin-bottom:0;">Ehrlich gesagt: Ein paar Extras müssen noch ergänzt werden.</p>
+        <ul>
+          <li><strong>Fertige Make-<code>.json</code>-Importdateien.</strong> Aktuell findest du die Szenarien als ausführliche Modul-für-Modul-Listen. Bis dahin baust du sie anhand dieser Listen selbst nach (siehe Buch).</li>
+          <li><strong>Aktuelle Screenshots</strong> der Tool-Oberflächen folgen ebenfalls.</li>
+        </ul>
+        <p style="margin:14px 0 0; color:var(--text-soft);">Alles, was du zum Bauen brauchst, steht als Text hier und im Buch. Die Importdateien und Bilder sind Bequemlichkeit obendrauf, keine Voraussetzung.</p>
+      </div>
+    </section>
+
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Online-Bonus zum Buch <strong>„Die 1-Personen-KI-Agentur"</strong>.<br>
+    Frei zugänglich, kostenlos, ohne Anmeldung. Ausführliche Erklärungen findest du in den jeweiligen Kapiteln im Buch.</p>
+  </div>
+</footer>
+</body>
+</html>
