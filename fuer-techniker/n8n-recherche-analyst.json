@@ -1,0 +1,105 @@
+{
+  "name": "Recherche-Analyst (Buch-Bonus)",
+  "nodes": [
+    {
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "field": "weeks",
+              "triggerAtDay": [1],
+              "triggerAtHour": 6
+            }
+          ]
+        }
+      },
+      "id": "b1a1e001-0000-4000-a000-000000000001",
+      "name": "Jeden Montag 06:00",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.2,
+      "position": [240, 300]
+    },
+    {
+      "parameters": {
+        "url": "https://www.example-fachportal.de/feed",
+        "options": {}
+      },
+      "id": "b1a1e001-0000-4000-a000-000000000002",
+      "name": "RSS-Quelle lesen",
+      "type": "n8n-nodes-base.rssFeedRead",
+      "typeVersion": 1.1,
+      "position": [460, 300],
+      "notes": "URL durch deinen echten RSS-Feed ersetzen. Fuer weitere Quellen diesen Node kopieren."
+    },
+    {
+      "parameters": {
+        "aggregate": "aggregateAllItemData",
+        "options": {}
+      },
+      "id": "b1a1e001-0000-4000-a000-000000000003",
+      "name": "Beitraege sammeln",
+      "type": "n8n-nodes-base.aggregate",
+      "typeVersion": 1,
+      "position": [680, 300]
+    },
+    {
+      "parameters": {
+        "modelId": "gpt-4.1-mini",
+        "messages": {
+          "values": [
+            {
+              "role": "user",
+              "content": "=Du bist mein Recherche-Analyst. Fasse die folgenden Branchen-Beitraege zu einem kompakten woechentlichen Markt-Briefing fuer meine Branche zusammen: die 3 bis 5 wichtigsten Entwicklungen, je 1 bis 2 Saetze, mit Quelle. Sachlich, kein Marketing.\n\nBeitraege:\n{{ JSON.stringify($json.data) }}"
+            }
+          ]
+        },
+        "options": {
+          "temperature": 0.3
+        }
+      },
+      "id": "b1a1e001-0000-4000-a000-000000000004",
+      "name": "KI: Briefing schreiben",
+      "type": "n8n-nodes-base.openAi",
+      "typeVersion": 1.8,
+      "position": [900, 300],
+      "notes": "Braucht eine OpenAI-Credential. Modell bei Bedarf auf ein aktuelles guenstiges Modell aendern."
+    },
+    {
+      "parameters": {
+        "fromEmail": "bot@deine-domain.de",
+        "toEmail": "ich@deine-domain.de",
+        "subject": "=Markt-Briefing – KW {{ $now.weekNumber }}",
+        "emailFormat": "text",
+        "text": "={{ $json.message.content }}",
+        "options": {}
+      },
+      "id": "b1a1e001-0000-4000-a000-000000000005",
+      "name": "Briefing per Mail",
+      "type": "n8n-nodes-base.emailSend",
+      "typeVersion": 2.1,
+      "position": [1120, 300],
+      "notes": "SMTP-Credential hinterlegen. Absender/Empfaenger anpassen."
+    }
+  ],
+  "connections": {
+    "Jeden Montag 06:00": {
+      "main": [[{ "node": "RSS-Quelle lesen", "type": "main", "index": 0 }]]
+    },
+    "RSS-Quelle lesen": {
+      "main": [[{ "node": "Beitraege sammeln", "type": "main", "index": 0 }]]
+    },
+    "Beitraege sammeln": {
+      "main": [[{ "node": "KI: Briefing schreiben", "type": "main", "index": 0 }]]
+    },
+    "KI: Briefing schreiben": {
+      "main": [[{ "node": "Briefing per Mail", "type": "main", "index": 0 }]]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "pinData": {},
+  "meta": {
+    "templateId": "buch-bonus-recherche-analyst"
+  }
+}
