@@ -55,15 +55,4 @@ Zu jeder Datei steht am Ende ein Verweis auf das ausführliche Kapitel im Buch.
 ### Web-Startseite
 - `index.html` – eine schlichte GitHub-Pages-Startseite, die den Bonus präsentiert. Wird über GitHub Pages (Quelle: Branch `main`, Ordner `/root`) als Webseite ausgeliefert.
 
-## Was hier (noch) NICHT liegt
-
-Ehrlich gesagt: Ein paar Dinge, die im Buch für diesen Online-Bonus in Aussicht gestellt werden, müssen noch ergänzt werden. Damit du nicht danach suchst:
-
-- **Fertige Make-`.json`-Blueprint-Dateien zum Import.** Aktuell findest du hier die Szenarien als ausführliche **Modul-für-Modul-Listen** (siehe `make-szenarien/README.md`), mit denen du die Szenarien in Make selbst nachbaust. Die fertigen Importdateien ergänzt der Autor hier später.
-- **Aktuelle Screenshots** der Tool-Oberflächen (Make, Notion, OpenAI-Modul usw.) sind noch nicht enthalten und folgen.
-
-Bis dahin gilt: Alles, was du zum Bauen brauchst, steht als Text hier und im Buch. Die Importdateien und Bilder sind Bequemlichkeit obendrauf, keine Voraussetzung.
-
----
-
 *Ausführliche Erklärung zu allen Inhalten: siehe die jeweiligen Kapitel im Buch „Die 1-Personen-KI-Agentur".*

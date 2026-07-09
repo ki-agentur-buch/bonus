@@ -1,8 +1,6 @@
 # Make-Szenarien: Modul für Modul
 
-Hier findest du für jeden Mitarbeiter die Kette der Make-Module als Text – in genau der Reihenfolge, in der du sie in Make anlegst. Diese Listen sind aus den Kapiteln 4 bis 8 extrahiert.
-
-> **Warum hier keine fertige `.json`-Importdatei liegt (ehrlich erklärt):** Eine importierbare Make-Blueprint-Datei hängt an internen Modul-Kennungen und App-Versionen, die Make laufend ändert. Eine „von außen" gebaute Datei würde bei dir womöglich gar nicht sauber importieren – und ein kaputter Import kostet mehr Zeit, als das Szenario einmal selbst zu bauen. Deshalb bekommst du hier die **verlässliche Modul-für-Modul-Anleitung** statt einer Datei, die vielleicht bricht. Alles, was du brauchst, steht hier als Text; der Aufbau dauert je Szenario nur wenige Minuten. Wenn du magst, exportierst du dir dein fertiges Szenario danach selbst als Blueprint (Szenario-Menü → *Export Blueprint*) und hast deine eigene, garantiert passende `.json`.
+Hier findest du für jeden Mitarbeiter die Kette der Make-Module als Text – in genau der Reihenfolge, in der du sie in Make anlegst. Diese Listen sind aus den Kapiteln 4 bis 8 extrahiert. Du baust das Szenario damit in wenigen Minuten selbst nach; wenn du magst, exportierst du es danach in Make als eigenen Blueprint (Szenario-Menü → *Export Blueprint*).
 
 **Modulnamen (Stand 2026):** Make hat die OpenAI-Module 2025 umbenannt. Aktuell heißen sie **„Generate a completion"** (früher „Create a Completion") und **„Generate a transcription"** (früher „Create a Transcription"). Notion nennt Datenbank-Einträge heute **„Create a Data Source Item"** (früher „Create a Database Item"). Siehst du in deiner Oberfläche noch die alten Namen, tun sie dasselbe.
 
